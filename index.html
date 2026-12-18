@@ -1,14 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr">
 
-<!-- 
-
-- 
-- 
-- Bonus : ajouter un trait séparateur entre le logo et les liens
-
--->
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -175,12 +167,72 @@
             color: rgb(0, 0, 255);
         }
 
+        .encart-newsletter {
+            margin-bottom: 15px;
+            padding: 10px;
+            background-color: #ebebeb;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            /* border: 2px solid #181a1e; */
+        }
+
+        .encart-newsletter h2 {
+            margin: 0;
+            color: #181a1e;
+        }
+
+        .encart-newsletter button {
+            border: 0;
+            color: white;
+            padding: 10px 20px;
+            font-family: inherit;
+            background-color: #181a1e;
+        }
+
         aside img {
             margin-top: 20px;
             width: 270px;
             border: 1px solid #f8f8f8;
-            border-radius: 8px;
 
+        }
+
+        .dialog-newsletter {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            width: 600px;
+        }
+
+        .dialog-newsletter::backdrop {
+            background-color: rgba(0, 0, 0, 0.5);
+        }
+
+        .bouton-fermer {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            border: 0;
+            padding: 2px 4px;
+            background-color: #181a1e;
+        }
+
+        .bouton-fermer img {
+            width: 14px;
+            height: 14px;
+        }
+
+        .dialog-form input {
+            border: 1px solid #181a1e;
+            padding: 9px 12px;
+        }
+
+        .dialog-form .bouton-inscription {
+            border: 0;
+            color: white;
+            padding: 10px 20px;
+            font-family: inherit;
+            background-color: #181a1e;
         }
 
         footer {
@@ -251,26 +303,38 @@
                 les plus populaires sont les jeux de sport, les jeux de tir et les jeux de rôle.
             </p>
 
-            <p>
-                Pour que les Français puissent profiter de tous ces avantages,<br />
-                il est important de savoir que la Playstation est disponible dans de nombreux magasins et en
-                ligne.<br />
-                Vous pouvez également trouver des jeux à des prix abordables et profiter de promotions régulières.
+            <div class="encart-newsletter">
+
+                <h2>Abonnez-vous à notre newsletter </h2>
+
+                <p>Restez informé de tout ce qui se passe en France et dans le monde grâce à notre newsletter.</p>
+
+                <button id="bouton-newsletter" class="favorite styled" type="button">S'abonner</button>
+            </div>
+            Pour que les Français puissent profiter de tous ces avantages,
+            il est important de savoir que la Playstation est disponible dans de nombreux magasins et en
+            ligne.<br />
+            Vous pouvez également trouver des jeux à des prix abordables et profiter de promotions
+            régulières.
             </p>
 
             <p>En conclusion, la <b>Playstation</b>est un excellent moyen de se divertir et de profiter<br />
-                Le black friday est le moment idéal pour s'offrir une Playstation et profiter de tous les avantages
+                Le black friday est le moment idéal pour s'offrir une Playstation et profiter de tous les
+                avantages
                 qu'elle
                 offre.
             </p>
             <p>
-                Son concurrent direct, la Xbox, est également une excellente console de jeux vidéos. Cependant, la
+                Son concurrent direct, la Xbox, est également une excellente console de jeux vidéos. Cependant,
+                la
                 <b>Playstation</b>
                 offre une expérience de jeu unique et des exclusivités qui ne sont pas disponibles sur la
                 Xbox.<br />
-                La <b>Playstation</b> est quand même la console la plus vendue au monde, avec plus de 100 millions
+                La <b>Playstation</b> est quand même la console la plus vendue au monde, avec plus de 100
+                millions
                 d'unités
-                vendue depuis sa sortie en 1994.<br />La Xbox elle a vendu environ 50 millions d'unités depuis sa
+                vendue depuis sa sortie en 1994.<br />La Xbox elle a vendu environ 50 millions d'unités depuis
+                sa
                 sortie
                 en
                 2001.<br />
@@ -278,7 +342,8 @@
                 intéressantes
                 comme le game
                 pass, mais la Playstation offre presque la mème offre avec le Playstation plus.<br />
-                La switch 2 est également une excellente console de jeux vidéos, mais elle est plus orientée vers
+                La switch 2 est également une excellente console de jeux vidéos, mais elle est plus orientée
+                vers
                 les jeux familiaux et les jeux en déplacement. La <b>Playstation</b> offre une expérience de jeu
                 plus immersive et des graphismes de meilleure qualité.
 
@@ -302,13 +367,16 @@
                 Mais la Playstation domine le marché des ventes sde consoles de jeux vidéos, avec plus de 100
                 millions
                 d'unités
-                vendues depuis sa sortie en 1994. La Xbox a vendu environ 50 millions d'unités depuis sa sortie en
+                vendues depuis sa sortie en 1994. La Xbox a vendu environ 50 millions d'unités depuis sa sortie
+                en
                 2001,
                 tandis
                 que la Nintendo Switch a vendu environ 92 millions d'unités depuis sa sortie en 2017.<br />
-                En conclusion, la Playstation est la console de jeux vidéos la plus populaire et la plus vendue au
+                En conclusion, la Playstation est la console de jeux vidéos la plus populaire et la plus vendue
+                au
                 monde,
-                offrant une expérience de jeu unique et des exclusivités qui ne sont pas disponibles sur les autres
+                offrant une expérience de jeu unique et des exclusivités qui ne sont pas disponibles sur les
+                autres
                 consoles. Si
                 vous cherchez à vous divertir et à profiter de tous les avantages qu'offre la Playstation.
                 Pour tout les pc, malgré que ils ont des meilleurs qualités de jeux, mais la ps5 reste au dessus
@@ -324,10 +392,45 @@
             <a href="https://www.mcdonalds.fr/" target="_blank"><img src="images/pub-macdo.png" /></a>
     </main>
 
+    <dialog id="popup" class="dialog-newsletter">
+        <button class="bouton-fermer">
+            <img src="images/close.svg" alt="Fermer" />
+        </button>
+        <h2>Ne manquez plus aucune actualité !</h2>
+
+        <p>Restez informé de tout ce qui se passe en France et dans le monde grâce à notre newsletter.
+
+            Recevez directement dans votre boîte mail les dernières actualités, les informations importantes et les
+            événements à ne pas manquer.
+
+            C'est gratuit, rapide et sans engagement !
+
+            Abonnez-vous dès maintenant et restez au cœur de l'information !</p>
+
+        <form class="dialog-form">
+            <input type="text" />
+            <button class="bouton-inscription">Je m'inscris</button>
+        </form>
+    </dialog>
+
     <footer>
         <div class="copyright">© Le Lyonnais - 2026</div>
         <div class="info">Site fictif, exercice de stage d'observation</div>
     </footer>
+
+    <script>
+        const bouton = document.getElementById("bouton-newsletter")
+        const popup = document.getElementById("popup")
+        const fermerBouton = document.querySelector(".bouton-fermer")
+
+        bouton.addEventListener("click", function () {
+            popup.showModal()
+        })
+
+        fermerBouton.addEventListener("click", function () {
+            popup.close()
+        })
+    </script>
 
 </body>
 
