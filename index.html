@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- 
+
+- 
+- 
+- Bonus : ajouter un trait séparateur entre le logo et les liens
+
+-->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playstation</title>
+    <style>
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Georgia;
+        }
+
+        .pub-fond {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("images/lyon-ville.png");
+            background-size: cover;
+        }
+
+
+
+        @media (max-width: 800px) {
+            .pub-fond {
+                display: none;
+            }
+        }
+
+
+        .nav-top {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            background-color: #181a1e;
+            border-bottom: 1px solid rgb(78, 78, 78);
+            mix-blend-mode: multiply;
+            isolation: isolate;
+        }
+
+
+        .logo-journal {
+            width: 280px;
+            height: auto;
+            display: block;
+            filter: brightness(0) invert(1);
+        }
+
+
+        nav {
+            position: sticky;
+            top: 0;
+            background-color: #181a1e;
+            z-index: 1;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            list-style: none;
+            margin: 0;
+            padding: 14px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 14px;
+        }
+
+        @media (max-width: 1000px) {
+            nav ul {
+                overflow: auto;
+                white-space: nowrap;
+                justify-content: unset;
+            }
+        }
+
+        nav ul li:nth-child(2),
+        nav ul li:nth-child(4) {
+            padding-right: 8px;
+            border-right: 1px solid rgb(78, 78, 78);
+        }
+
+        nav ul li img {
+            width: 16px;
+            height: 16px;
+        }
+
+        nav a {
+            position: relative;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            color: rgb(248, 248, 248);
+            text-decoration: none;
+        }
+
+        nav a::after {
+            content: "";
+            position: absolute;
+            top: 110%;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background-color: rgb(240, 214, 130);
+            transform: scaleX(0);
+            opacity: 0;
+            will-change: transform, opacity;
+            transition: transform 80ms, opacity 80ms;
+        }
+
+        nav a:hover::after {
+            transform: none;
+            opacity: 1;
+        }
+
+
+        main {
+            position: relative;
+            max-width: 800px;
+            display: flex;
+            gap: 20px;
+            margin: 0 auto;
+            margin-top: 80px;
+            padding: 20px;
+            padding-top: 0;
+            background-color: white;
+            border-radius: 10px;
+        }
+
+        @media (max-width: 625px) {
+            main {
+                flex-direction: column;
+            }
+
+            aside {
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 800px) {
+            main {
+                margin-top: 0;
+            }
+        }
+
+
+        h1 {
+            color: rgb(0, 0, 0);
+            font-family: Impact;
+            font-weight: normal;
+        }
+
+        .auteur {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            color: #797979;
+        }
+
+        p,
+        ul {
+            color: rgb(0, 0, 0)
+        }
+
+        a {
+            color: rgb(0, 0, 255);
+        }
+
+        aside img {
+            margin-top: 20px;
+            width: 270px;
+            border: 1px solid #f8f8f8;
+            border-radius: 8px;
+
+        }
+
+        footer {
+            position: relative;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 10px;
+            margin-top: 20px;
+            color: rgb(255, 255, 255);
+            background-color: hwb(0 11% 89%);
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <a class="pub-fond" href="https://www.lyon.fr/" target="_blank"></a>
+
+
+    <div class="nav-top">
+        <img src="images/logo-lelyonnais-blanc.png" alt="Le Lyonnais" class="logo-journal" />
+    </div>
+    <nav class="nav-bottom">
+        <ul>
+            <li><a href=""><img src="images/menu.svg" /> Menu</a></li>
+            <li><a href=""><img src="images/loupe.svg" /></a></li>
+            <li><a href="">Présidentielle 2027</a></li>
+            <li><a href="">Ukraine</a></li>
+            <li><a href="">International</a></li>
+            <li><a href="">Politique</a></li>
+            <li><a href="">Société</a></li>
+            <li><a href="">Économie</a></li>
+            <li><a href="">Idées</a></li>
+            <li><a href="">Culture</a></li>
+            <li><a href="">Le Goût du Monde</a></li>
+            <li><a href="">Sciences</a></li>
+            <li><a href="">Sport</a></li>
+            <li><a href="">Pixels</a></li>
+        </ul>
+
+        </li>
+        </ul>
+    </nav>
+
+    <main>
+        <article>
+            <h1>Playstation</h1>
+            <p class="auteur">Par Jalil Rahil Vaise [Lyon] <br />
+                Publié aujourd'hui a 10h, modifié à 10h01 </p>
+
+            <p>Dans un monde remplis de travail et de personnes débordées, il faut savoir s'amuser.<br />
+                Mais pas n'importe comment, il faecor t savoir se divertir avec des jeux vidéos. Et quoi de mieux que la
+                Playstation pour cela ?
+                Une récente étude a montré que les jeux vidéos peuvent améliorer la mémoire, la concentration et
+                même la
+                créativité. Alors n'hésitez pas à vous offrir une Playstation pour profiter de tous ces avantages !
+            </p>
+
+            <p><b>Le SELL (Syndicat des Éditeurs de Logiciels de Loisirs)</b>, avec médiamétrie, a réalisé une étude
+                auprès de 4 001 personnes.<br />
+                Les résultats sont unanimes, 40M de joueurs de jeux vidéos en France. 76% d'eux jouent chaque
+                semaine.<br />
+                Ce qui fait de la France le 4ème pays européen en terme de joueurs de jeux vidéos.<br />
+                75% des joueurs sont des hommes et 25% sont des femmes. L'âge moyen des joueurs est de 34 ans.<br />
+                Les français jouent principalement sur console (Playstation, Xbox, Nintendo Switch) et sur PC. Les
+                jeux
+                les plus
+                populaires sont les jeux de sport, les jeux de tir et les jeux de rôle.
+            </p>
+
+            <p>
+                Pour que les Français puissent profiter de tous ces avantages,<br />
+                il est important de savoir que la Playstation est disponible dans de nombreux magasins et en
+                ligne.<br />
+                Vous pouvez également trouver des jeux à des prix abordables et profiter de promotions régulières.
+            </p>
+
+            <p>En conclusion, la <b>Playstation</b>est un excellent moyen de se divertir et de profiter<br />
+                Le black friday est le moment idéal pour s'offrir une Playstation et profiter de tous les avantages
+                qu'elle
+                offre.
+            </p>
+            <p>
+                Son concurrent direct, la Xbox, est également une excellente console de jeux vidéos. Cependant, la
+                <b>Playstation</b>
+                offre une expérience de jeu unique et des exclusivités qui ne sont pas disponibles sur la
+                Xbox.<br />
+                La <b>Playstation</b> est quand même la console la plus vendue au monde, avec plus de 100 millions
+                d'unités
+                vendue depuis sa sortie en 1994.<br />La Xbox elle a vendu environ 50 millions d'unités depuis sa
+                sortie
+                en
+                2001.<br />
+                La <b>Playstation</b> est meilleur que la Xbox malgré que la Xbox est des fonctionnalités
+                intéressantes
+                comme le game
+                pass, mais la Playstation offre presque la mème offre avec le Playstation plus.<br />
+                La switch 2 est également une excellente console de jeux vidéos, mais elle est plus orientée vers
+                les jeux familiaux et les jeux en déplacement. La <b>Playstation</b> offre une expérience de jeu
+                plus immersive et des graphismes de meilleure qualité.
+
+
+            </p>
+
+
+            <ul>
+
+                <li><a href="https://www.nintendo.com/fr-fr/" target="_blank">Nintendo Switch</a></li>
+
+                <li><a href="https://www.xbox.com/fr-FR/" target="_blank">Xbox Series S et X</a></li>
+
+                <li><a href="https://store.steampowered.com/?l=french" target="_blank">PC (Steam)</a></li>
+
+                <li><a href="https://www.playstation.com/fr-fr/" target="_blank">Playstation 5</a></li>
+            </ul>
+
+            </ul>
+            <p>
+                Mais la Playstation domine le marché des ventes sde consoles de jeux vidéos, avec plus de 100
+                millions
+                d'unités
+                vendues depuis sa sortie en 1994. La Xbox a vendu environ 50 millions d'unités depuis sa sortie en
+                2001,
+                tandis
+                que la Nintendo Switch a vendu environ 92 millions d'unités depuis sa sortie en 2017.<br />
+                En conclusion, la Playstation est la console de jeux vidéos la plus populaire et la plus vendue au
+                monde,
+                offrant une expérience de jeu unique et des exclusivités qui ne sont pas disponibles sur les autres
+                consoles. Si
+                vous cherchez à vous divertir et à profiter de tous les avantages qu'offre la Playstation.
+                Pour tout les pc, malgré que ils ont des meilleurs qualités de jeux, mais la ps5 reste au dessus
+                avec
+                son prix qui est bien plus bas qu'un pc.
+            </p>
+        </article>
+        <aside>
+            <a href="https://www.coca-cola.com/fr/fr" target="_blank"><img src="images/coca-pub.webp" /></a>
+            <a href="https://www.playstation.com/fr-fr/" target="_blank"><img src="images/play-pub.jpg" /></a>
+            <a href="https://www.renault.fr/" target="_blank"><img src="images/renault-pub.jpg" /></a>
+            <a href="https://www.nintendo.com/fr-fr/" target="_blank"><img src="images/switch-pub.jpg" /></a>
+            <a href="https://www.mcdonalds.fr/" target="_blank"><img src="images/pub-macdo.png" /></a>
+    </main>
+
+    <footer>
+        <div class="copyright">© Le Lyonnais - 2026</div>
+        <div class="info">Site fictif, exercice de stage d'observation</div>
+    </footer>
+
+</body>
+
+</html>
